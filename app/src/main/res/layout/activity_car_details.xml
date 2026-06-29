@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:id="@+id/rootCarDetails"
+    >
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvCarTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Auto"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvCarKm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kilometraža: 0 km"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="?attr/colorOnSurface"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/tvCarKmUpdated"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ažurirano: —"
+            android:textSize="13sp"
+            android:textColor="?attr/colorOnSurfaceVariant"
+            android:layout_marginTop="2dp" />
+
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Servisna knjižica"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvServices"
+            android:layout_width="match_parent"
+            android:layout_height="300dp"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnAddService"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Dodaj servis"
+            android:layout_marginTop="10dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Izveštaj"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:id="@+id/tvReportSmall"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mali servis za: -"
+            android:layout_marginBottom="6dp"
+            android:drawableStart="@drawable/ic_service_small"
+            android:drawablePadding="8dp"
+            android:gravity="center_vertical"
+            android:textSize="14sp"/>
+
+        <TextView
+            android:id="@+id/tvReportBig"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Veliki servis za: -"
+            android:layout_marginBottom="6dp"
+            android:drawableStart="@drawable/ic_service_big"
+            android:drawablePadding="8dp"
+            android:gravity="center_vertical"
+            android:textSize="14sp"/>
+
+        <TextView
+            android:id="@+id/tvReportOil"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Zamena ulja za: -"
+            android:layout_marginBottom="6dp"
+            android:drawableStart="@drawable/ic_service_oil"
+            android:drawablePadding="8dp"
+            android:gravity="center_vertical"
+            android:textSize="14sp"/>
+
+        <Button
+            android:id="@+id/btnUpdateKm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ažuriraj kilometražu"
+            android:layout_marginTop="10dp"
+            />
+
+
+    </LinearLayout>
+</ScrollView>

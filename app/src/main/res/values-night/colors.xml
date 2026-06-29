@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <color name="report_warn_bg">#4A3B00</color>
+    <color name="report_warn_text">#FFE08A</color>
+
+    <color name="report_danger_bg">#4B1F24</color>
+    <color name="report_danger_text">#FFB3BD</color>
+
+</resources>

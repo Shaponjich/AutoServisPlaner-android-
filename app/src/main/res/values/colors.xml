@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="warn_yellow">#FFF3CD</color>
+    <color name="danger_red">#F8D7DA</color>
+
+    <color name="warn_yellow_text">#856404</color>
+    <color name="danger_red_text">#721C24</color>
+
+    <color name="md_theme_light_tertiaryContainer">#FFF3CD</color>
+    <color name="md_theme_light_onTertiaryContainer">#664D03</color>
+
+    <color name="md_theme_dark_tertiaryContainer">#4A3B00</color>
+    <color name="md_theme_dark_onTertiaryContainer">#FFE08A</color>
+
+    <color name="report_warn_bg">#FFF3CD</color>   <!-- topla žuta -->
+    <color name="report_warn_text">#664D03</color>
+
+    <color name="report_danger_bg">#F8D7DA</color> <!-- svetlo crvena -->
+    <color name="report_danger_text">#721C24</color>
+
+</resources>
